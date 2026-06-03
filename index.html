@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔄 Unit Converter</h1>
+        <div class="tabs">
+            <button class="tab active" data-cat="length">Length</button>
+            <button class="tab" data-cat="weight">Weight</button>
+            <button class="tab" data-cat="temp">Temperature</button>
+            <button class="tab" data-cat="speed">Speed</button>
+            <button class="tab" data-cat="data">Data</button>
+        </div>
+        <div class="converter">
+            <div class="input-group">
+                <input type="number" id="inputVal" value="1" step="any">
+                <select id="fromUnit"></select>
+            </div>
+            <div class="swap-btn" id="swapBtn">⇅</div>
+            <div class="input-group">
+                <input type="text" id="outputVal" readonly>
+                <select id="toUnit"></select>
+            </div>
+        </div>
+        <div class="common" id="commonConversions"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
